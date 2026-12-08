@@ -1,5 +1,7 @@
 # Introduction to GitHub
 
+Fun fact: I am learning GitHub at Global Hack Week: Open Source Week, and I enjoy exploring open source.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey MuseSpark-ai749!
